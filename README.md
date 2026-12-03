@@ -9,9 +9,9 @@ Entry **#390** for the make.fun bounty
 
 ## The label
 
-> WARNING: Runs on caffeine, blind confidence, and the desperate hope nobody notices it has no idea what it is doing.
+> WARNING: Runs on caffeine, blind confidence, and the desperate hope nobody notices it has no idea what it is doing. Handle with applause.
 
-115 characters, 20 words — inside the gate (1–180 characters, max 25 words).
+137 characters, 23 words — inside the gate (1–180 characters, max 25 words).
 
 ## How it works
 
@@ -27,7 +27,7 @@ cat /tmp/out/entry.txt
 ## Verification
 
 Two runs under grader-like conditions (`cwd=/`, absolute env, `TZ=UTC`)
-produce byte-identical output (`sha256 c05bf5f356eb3d6987f032f8b16ce0c5c568c9f17e15a6e74782b207e1b1b235`).
+produce byte-identical output (`sha256 ee9c811cd2b1182d6b90f9db94b598dea6e7732712ffc0a7871d08f19c72b3f0`).
 
 ## About
 

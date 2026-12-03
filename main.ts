@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LABEL =
-  "WARNING: Runs on caffeine, blind confidence, and the desperate hope nobody notices it has no idea what it is doing.";
+  "WARNING: Runs on caffeine, blind confidence, and the desperate hope nobody notices it has no idea what it is doing. Handle with applause.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
